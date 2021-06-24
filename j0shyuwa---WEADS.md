@@ -1,12 +1,9 @@
 
+# WEADS
 
-
-
-<h1 align="center">WEADS</h1> <br>
-
-<p align="center">
-Web-Based Engineering + Data Science Application 
-</p>
+<h2 align="center">
+:computer:Web-Based Engineering + Data Science Application 
+</h2>
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
@@ -84,15 +81,15 @@ This is video will show the way how to use this appliaction :point_right: [Video
 
 ## Features
 
-A few of the things you can do with GitPoint:
+GitPoint let's you: :point_down:
 
-* Upload excel files 
-* Upload .dat file format
-* Filter and instant access to entire database network
-* Privacy controls for sharing data only within approved groups
-* Instant report generation
+* Upload excel files.
+* Upload .dat file format.
+* Filter and instant access to entire database network.
+* Privacy controls for sharing data only within approved groups.
+* Instant report generation :page_facing_up:.
 
 
 ## Feedback
 
-Feel free to send us feedback via emailing josh@joshlevylabs.com
+Feel free to send us a feedback via [email](mailto:josh@joshlevylabs.com) to help us improve.
