@@ -1,6 +1,23 @@
 # REAL ESTATE PRICING PREDICTIONS
 Elio Aybar, Cristal Garcia, Sunny Li, and Matt Norgren)  
 
+## TABLE OF CONTENT:
+- [PROBLEM STATEMENT](#problem-statement)
+- [PROJECT DEFINITION OF VARIABLES](#project-definition-of-variables)
+- [FEATURES & TARGET VARIABLE](#features--target-variable)
+- [LIMITATIONS AND DELIMITATIONS OF DATA](#limitations-and-delimitations-of-data)
+- [LIMITATIONS AND DELIMITATIONS OF DATA PART2](#limitations-and-delimitations-of-data-part2)
+- [IS IT ALL HERE?](#is-it-all-here)
+- [DATA EXPLORATION](#data-exploration)
+- [METHODOLOGY](#methodology)
+- [FRAMEWORK](#framework)
+- [RESULTS](#results)
+    - [MODELING RESULTS](#modeling-results)
+    - [MODELING RESULTS DIFFERENT FEATURES](#modeling-results-different-features)
+- [XGBOOST](#xgboost)
+- [FUTURE CONSIDERATIONS](#future-considerations)
+
+## PROBLEM STATEMENT
 
 #### GOAL: 
 PREDICT MEDIAN HOUSE PRICES GIVEN CONVENTIONAL ATTRIBUTES AND PRESENCE OF A TARGET AND/OR STARBUCKS
@@ -12,9 +29,7 @@ TESTING NONCONVENTIONAL FEATURES TO SEE IF WORTH EXPLORING IN THE FUTURE
 DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES. 
 
 
-## PROBLEM STATEMENT
-
-### PROJECT DEFINITION OF VARIABLES
+## PROJECT DEFINITION OF VARIABLES
 
 | PROJECT | VARIABLE|
 |---------|---------|
@@ -25,7 +40,7 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 |Food Desert & Economic Data: |73K X 148|
 |Hospital Ratings: |4.8K X 28|
 
-### FEATURES & TARGET VARIABLE
+## FEATURES & TARGET VARIABLE
 
 |  |  |
 |--|--|
@@ -38,14 +53,14 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 |Target Locations||
 |Pricing||
 
-### LIMITATIONS AND DELIMITATIONS OF DATA
+## LIMITATIONS AND DELIMITATIONS OF DATA
 
 #### 01. Hospital: hospital deserts distance between hospital and home)
 #### 02. Public School Data: Creating Student to Teacher Ratio
 #### 03. Food Desert Data: converting CensusTract number to Zipcode
 #### 04. Starbucks and Target
 
-### LIMITATIONS AND DELIMITATIONS OF DATA PART2
+## LIMITATIONS AND DELIMITATIONS OF DATA PART2
 
 
 |  | |
@@ -57,7 +72,7 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 |Aggregation of Features | • Number of Bedrooms <BR> • Dwelling Type |
 
 
-### IS IT ALL HERE?
+## IS IT ALL HERE?
 
 - Scarcity of price
 - Duplicative feature types
@@ -68,7 +83,7 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 - Melting and Reshaping
 
 
-### DATA EXPLORATION
+## DATA EXPLORATION
 #### Featurization:
 - 90% time spent feature engineering (5.5 weeks)
 - Individually worked on datasets separately:
@@ -77,7 +92,7 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 - Consolidated features and visualized relationship
 
 
-### METHODOLOGY
+## METHODOLOGY
 - Models
     - Linear Regression
     - Decision Tree
@@ -88,7 +103,7 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
     - XGBoost
 
 
-### FRAMEWORK
+## FRAMEWORK
 #### 1. Validation Methodology
 - Compare Desired Errors with Training and Cross Validation errors
 
@@ -145,11 +160,21 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 - **XGBoost**
   - **RMSE = 112413**
 
-### XGBOOST
-##### eXtreme Gradient Boosted trees
-##### Most powerful machine learning algorithm up until today
-##### Features:
+## XGBOOST
+#### eXtreme Gradient Boosted trees
+#### Most powerful machine learning algorithm up until today
+#### Features:
 - Regularized boosting ( prevent overfitting)
 - Can handle missing values
 - Parallel processing
 - Can cross validation at each iteration
+
+## FUTURE CONSIDERATIONS 
+- New dataset or extension of features
+- Number of bathrooms, rent cost, Square footage, etc.
+- Dollar trees stores, Dunkin donuts, pharmacies, supermarkets, etc
+- Complex imputation methods
+    - Focus on the hospital specifically, calculate the radii of hospitals, then use radii to weigh the hospital rating for each zip code.
+- Robust test
+    - Replacing zip code with county/city
+- Include time series data to the analysis
