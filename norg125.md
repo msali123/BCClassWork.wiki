@@ -9,12 +9,15 @@ Elio Aybar, Cristal Garcia, Sunny Li, and Matt Norgren)
 - [LIMITATIONS AND DELIMITATIONS OF DATA PART2](#limitations-and-delimitations-of-data-part2)
 - [IS IT ALL HERE?](#is-it-all-here)
 - [DATA EXPLORATION](#data-exploration)
+- [HEATMAP, PCA & FEATURE IMPORTANCE](#heatmap-pca--feature-importance)
+- [TARGET VARIABLE EXPLORATION](#target-variable-exploration)
 - [METHODOLOGY](#methodology)
 - [FRAMEWORK](#framework)
 - [RESULTS](#results)
     - [MODELING RESULTS](#modeling-results)
     - [MODELING RESULTS DIFFERENT FEATURES](#modeling-results-different-features)
 - [XGBOOST](#xgboost)
+- [FINDINGS](#findings)
 - [FUTURE CONSIDERATIONS](#future-considerations)
 
 ## PROBLEM STATEMENT
@@ -91,6 +94,15 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
   - Captured summary statistics
 - Consolidated features and visualized relationship
 
+## HEATMAP, PCA & FEATURE IMPORTANCE
+![](./img/heatmap.png)
+![](./img/pca.png)
+![](./img/feature.png)
+
+## TARGET VARIABLE EXPLORATION
+![](./img/target.png)
+![](./img/variable.png)
+![](./img/exploration.png)
 
 ## METHODOLOGY
 - Models
@@ -168,6 +180,23 @@ DIFFERENT TYPES OF NEIGHBORHOODS MAY ATTRACT SPECIFIC BUSINESSES.
 - Can handle missing values
 - Parallel processing
 - Can cross validation at each iteration
+
+## FINDINGS
+![](./img/findings.png)
+
+### Target Density
+![](./img/targetdensity.png)
+
+### Starbucks Density
+![](./img/starbucks.png)
+
+### Starbucks Influence
+![](./img/starbucksinfluence.png)
+
+## CONCLUSIONS
+- Non-conventional features may be economic indicators.
+- We spent 80% of time on addressing a number of issues around data quality, standards, access.
+- We have plans for model optimization but didn’t have time to achieve it.
 
 ## FUTURE CONSIDERATIONS 
 - New dataset or extension of features
