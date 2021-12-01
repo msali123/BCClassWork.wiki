@@ -14,11 +14,9 @@ RoboShib is a innovative token with mass appeal and ready to take the crypto wor
 - [Roadmap](#roboship-roadmap)
 
 
-<a style="display:block; height:50px; width:200px; background: red; color:white; text-align:center; font-weight:bold; font-size:100%; line-height:50px; font-family:Arial; border-radius: 20px; text-decoration: none;" href="#" >BUY ON UNISWAP</a>
-
-
-<a style="display:block; height:50px; width:200px; background: #0088CC; color:white; text-align:center; font-weight:bold; font-size:100%; line-height:50px; font-family:Arial; border-radius: 20px; text-decoration: none;" href="https://t.me/roboshib" >JOIN TELEGRAM</a>
-
+<h2 align="center">
+<a href="#" >BUY ON UNISWAP :fire:</a><br>
+</h2>
 
 ### Liquidity will be locked post launch
 
