@@ -31,7 +31,7 @@ RoboShib is a innovative token with mass appeal and ready to take the crypto wor
 
 <h3 style="color:red;">ROBOSHIB Token ($ROBOSHIB) is a reflective ERC20 token.</h3>
 
-<h3>"By holding $ROBOSHIB you will have an ever-increasing supply of tokens"</h3>
+<h3>:moneybag:"By holding $ROBOSHIB you will have an ever-increasing supply of tokens":moneybag:</h3>
 
 ## Robo Swap
 This easy to use swap will give the ability to trade with verified partner tokens in which we will announce in the near future.
