@@ -1,0 +1,7 @@
+<h1 align="center"><a href="https://roboshib.com/" target="_blank"><img src="./photo2.jpg"  height="200px"/></a></h1>
+
+<h1 align="center">RoboShib</h1>
+
+<h2 align="center">RoboShib is a decentralized token on ETHEREUM with leading tokenomics that rewards all holders.</h2>
+
+RoboShib is a innovative token with mass appeal and ready to take the crypto world by storm! Join the telegram and come be a part of this moon mission.
