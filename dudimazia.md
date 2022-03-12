@@ -374,6 +374,7 @@ def print_args_summary(args):
     
 ```
 
+```python
 def args_parse():
     parser = argparse.ArgumentParser(description='Fonts Automation Script')
     # General configurations:
@@ -382,23 +383,33 @@ def args_parse():
     parser.add_argument('--dataset_filename', default=r"D:\DeepTrainingData\fonts_dataset\fonts_dataset.npy", help='dataset filename')
     parser.add_argument('--squeezed_dataset_filename', default=r'D:\DeepTrainingData\fonts_dataset\squeezed_dataset.npy', help='squeezed dataset filename')
     parser.add_argument('--debug', action='store_true', help='activate debug mode. default=False')
+```
 
-    # CSV Data filter options:
+## CSV Data filter options:
+Filtering will help to view the required data with more specific options
+
+```python
     parser.add_argument('--cert', default=None, help='filter csv data by a unique cert')
     parser.add_argument('--mask', default=None, help='filter csv data by a unique mask')
     parser.add_argument('--src', default=None, help='filter csv data by a unique source (Mrz/Viz)')
     parser.add_argument('--field', default=None, help='filter csv data by a unique field')
     parser.add_argument('--char', default=None, help='filter csv data by a unique char')
+```
 
-    # Learning process options:
+## Learning process options:
+Adding Arguments, which is what we use to specify which command-line options the program is willing to accept.
+```python
     parser.add_argument('--reset_data_dict', action='store_true', help='whether to reset the whole dataset for a specific char (all chars if not filtered). default=False')
     parser.add_argument('--skip_existed_mask', action='store_true', help='skip masks that already existed in data. default=False')
     parser.add_argument('--ignore_mask_reset', action='store_false', help='whether to add a learn data to an existed mask. default=True')
     parser.add_argument('--augment', action='store_true', help='add augmentations to generalize the data. default=False')
     parser.add_argument('--short_augment', action='store_true', help='depends on `--augment` flag, enables short augmentations option. default=False')
     parser.add_argument('--run_permissive_th', action='store_true', help='in case you wish the thresholds decision would be lower. default=False')
+```
 
-    # CSV data details:
+
+## CSV data details:
+```python
     parser.add_argument('--csv_data_dir_path', default=r'C:\DeepTrainingData\fonts_training_data\Init_Dataset')
     parser.add_argument('--csv_data_filename', default='FontReplacementCropCharsSamples_Train_Cleaned.csv')
     parser.add_argument('--second_dir_src', default=None, help='seconds csv data dir to merge with the first one')
@@ -406,7 +417,7 @@ def args_parse():
     args = parser.parse_args()
     print_args_summary(args)
     return args
-
+```
 
 if __name__ == '__main__':
     args = args_parse()
@@ -428,7 +439,8 @@ if __name__ == '__main__':
     )
 
     # Learn the uploaded data:
-    fonts_handler.learn_data(  # [reset_dict, skip_existed_mask, reset_mask_data, augment, short_augment, permissive_th]
+    fonts_handler.learn_data(  
+# [reset_dict, skip_existed_mask, reset_mask_data, augment, short_augment, permissive_th]
         csv_data,
         reset_dict=args.reset_data_dict,
         skip_existed_mask=args.skip_existed_mask,
@@ -437,11 +449,16 @@ if __name__ == '__main__':
         short_augment=args.short_augment,
         permissive_th=args.run_permissive_th
     )
+```
 
-    # Verify the learned data:
-    fonts_handler.verify_data_dict()
+## Verify the learned data:
+
+
+fonts_handler.verify_data_dict()
+
     # Save the learned data:
     fonts_handler.save_data_dict()
     # Squeeze and save the learned data: (for service use)
     fonts_handler.squeeze_data_dict(save_file=args.squeezed_dataset_filename)
     print('done.')
+```
