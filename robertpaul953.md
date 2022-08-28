@@ -1,4 +1,8 @@
-### LIFE CHANGER
+# LIFE CHANGER
+
+<p align="center">
+<img src="./logo.png" width="50%" height="50%"/>
+</p>
 
 # Millions in Transactions
 
@@ -23,7 +27,7 @@ Life Token has a maximum supply of 100,000,000 tokens.
 | 3% | 3% | 3% |
 
 ### Token Address
-0x1454f1b87ec7A6027D267074EC45073f21B640dB
+0x1B5B9186E57B0240F2cd930840a809D6616794FC
 
 ## LIFE CHANGER AIRDROP
 ### TOTAL REWARD:​
